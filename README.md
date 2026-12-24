@@ -31,9 +31,22 @@ Esses programas definem multiplicação sem sinal e com sinal, divisão sem sina
 
 Já estão montadas nos arquivos .drs as operações de: 6x4 (sem sinal); 6x4, 6x-4, -6x4 e -6x-4 (com sinal); 9/2 (sem sinal); 9/2, 9/-2, -9/2, -9/-2 (com sinal); e 17%3 (sem sinal).
 
+## Como abrir
+
+1. Instale o [Deeds](https://www.digitalelectronicsdeeds.com/), simulador gratuito para Windows.
+2. Abra `project/Circuito Deeds/zepto_processador_iii.pbs`.
+3. Carregue nas memórias ROM o par de arquivos `_lsb.drs` e `_msb.drs` de um dos programas em `project/Arquivos de memória` e inicie a simulação.
+
 ## Relatório detalhado
 
 O relatório detalhado explicando cada parte da implementação do processador, bem como da elaboração dos programas feitos, pode ser visto no arquivo Projeto_G46.pdf.
 
 ## License
 [MIT](https://choosealicense.com/licenses/mit/)
+
+---
+
+> **Sobre esta versão:** o projeto original foi feito sem IA. Em 24/12/2026, o repositório foi revitalizado com auxílio de IA (Claude). [Ver a versão original](https://github.com/ciriatico/ZeptoProcessador-III/tree/v1.0.0).
+>
+> O que a IA fez:
+> - Adicionou instruções para abrir o projeto. O circuito não mudou nem foi simulado de novo.
